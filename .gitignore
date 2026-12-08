@@ -1,0 +1,12 @@
+node_modules/
+out/
+self/
+self2/
+*.js.map
+.DS_Store
+
+# Vim temporary files
+.*.sw?
+*.swp
+*.swo
+*.swn

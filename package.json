@@ -1,0 +1,22 @@
+{
+  "name": "clj-lisp",
+  "version": "0.1.0",
+  "description": "A ClojureScript-style Lisp that compiles to JavaScript",
+  "type": "module",
+  "bin": {
+    "clj-lisp": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/cli.js",
+    "./runtime": "./src/runtime.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bootstrap": "node src/cli.js compile lisp/clj_lisp/cli.cljs -o self/cli.js -p lisp",
+    "repl": "node src/cli.js repl"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
